@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "cstddef": "c",
+        "limits": "c",
+        "type_traits": "c",
+        "usart.h": "c",
+        "main.h": "c",
+        "stdio.h": "c"
+    }
+}

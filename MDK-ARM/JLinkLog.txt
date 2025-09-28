@@ -1,0 +1,138 @@
+T8A58 019:439.496   SEGGER J-Link V8.62 Log File
+T8A58 019:439.556   DLL Compiled: Aug 20 2025 11:43:57
+T8A58 019:439.560   Logging started @ 2025-09-28 03:14
+T8A58 019:439.564   Process: D:\Program Files\keilv5\UV4\UV4.exe
+T8A58 019:439.570 - 1994.610ms 
+T8A58 019:439.578 JLINK_SetWarnOutHandler(...)
+T8A58 019:439.582 - 0.004ms 
+T8A58 019:439.588 JLINK_OpenEx(...)
+T8A58 019:441.628   Firmware: J-Link Pro V4 V11 PLUS Feb compiled 20 2025 16:24:17 
+T8A58 019:442.500   Firmware: J-Link Pro V4 V11 PLUS Feb compiled 20 2025 16:24:17 
+T8A58 019:442.604   Decompressing FW timestamp took 83 us
+T8A58 019:444.514   Hardware: V11.00
+T8A58 019:444.520   S/N: 601024530
+T8A58 019:444.524   OEM: SEGGER
+T8A58 019:444.532   Feature(s): FlashBP, GDB, JFlash, FlashDL, RDI
+T8A58 019:445.258   Bootloader: (FW returned invalid version)
+T8A58 019:445.760   USB speed mode: High speed (480 MBit/s)
+T8A58 019:446.044   TELNET listener socket opened on port 19021
+T8A58 019:449.674   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T8A58 019:449.756   WEBSRV Webserver running on local port 19080
+T8A58 019:449.834   Looking for J-Link GUI Server exe at: C:\Keil_v5\ARM\Segger\JLinkGUIServer.exe
+T8A58 019:449.868   Looking for J-Link GUI Server exe at: C:\Program Files (x86)\SEGGER\JLink\\JLinkGUIServer.exe
+T8A58 019:449.892   Forking J-Link GUI Server: C:\Program Files (x86)\SEGGER\JLink\\JLinkGUIServer.exe
+T8A58 019:464.968   J-Link GUI Server info: "J-Link GUI server V6.70 "
+T8A58 019:465.034   J-Link GUI Server: Connection breakdown.
+T8A58 019:465.064 - 25.476ms returns "O.K."
+T8A58 019:465.084 JLINK_GetEmuCaps()
+T8A58 019:465.088 - 0.004ms returns 0xB9FF7BBF
+T8A58 019:465.252 JLINK_TIF_GetAvailable(...)
+T8A58 019:465.380 - 0.126ms 
+T8A58 019:465.388 JLINK_SetErrorOutHandler(...)
+T8A58 019:465.390 - 0.004ms 
+T8A58 019:465.402 JLINK_ExecCommand("ProjectFile = "C:\Users\dell\Desktop\stm32_wb55\My_Test\BLE\HSE_LSE\BLE_p2pServer_HSE_HSI_LSE\MDK-ARM\JLinkSettings.ini"", ...). 
+T8A58 019:467.364 - 1.962ms returns 0x00
+T8A58 019:467.384 JLINK_ExecCommand("Device = STM32WB55RGVx", ...). 
+T8A58 019:467.612   Flash bank @ 0x08000000: SFL: Parsing sectorization info from ELF file
+T8A58 019:467.620     FlashDevice.SectorInfo[0]: .SectorSize = 0x00001000, .SectorStartAddr = 0x00000000
+T8A58 019:467.628   FlashBank @0x08000000: Sectorization info from SFL ELF file ignored because sectorization override from DLL / XML file is active.
+T8A58 019:467.884   Flash bank @ 0x08000000: SFL: Parsing sectorization info from ELF file
+T8A58 019:467.894     FlashDevice.SectorInfo[0]: .SectorSize = 0x00001000, .SectorStartAddr = 0x00000000
+T8A58 019:467.900   FlashBank @0x1FFF8000: Sectorization info from SFL ELF file ignored because sectorization override from DLL / XML file is active.
+T8A58 019:467.914   Device "STM32WB55RG" selected.
+T8A58 019:468.170 - 0.779ms returns 0x00
+T8A58 019:468.180 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T8A58 019:468.188   ERROR: Unknown command
+T8A58 019:468.194 - 0.007ms returns 0x01
+T8A58 019:468.206 JLINK_GetHardwareVersion()
+T8A58 019:468.212 - 0.004ms returns 110000
+T8A58 019:468.216 JLINK_GetDLLVersion()
+T8A58 019:468.220 - 0.003ms returns 86200
+T8A58 019:468.224 JLINK_GetOEMString(...)
+T8A58 019:468.230 JLINK_GetFirmwareString(...)
+T8A58 019:468.234 - 0.003ms 
+T8A58 019:468.240 JLINK_GetDLLVersion()
+T8A58 019:468.244 - 0.003ms returns 86200
+T8A58 019:468.250 JLINK_GetCompileDateTime()
+T8A58 019:468.252 - 0.004ms 
+T8A58 019:468.260 JLINK_GetFirmwareString(...)
+T8A58 019:468.262 - 0.003ms 
+T8A58 019:468.268 JLINK_GetHardwareVersion()
+T8A58 019:468.270 - 0.003ms returns 110000
+T8A58 019:468.276 JLINK_GetSN()
+T8A58 019:468.280 - 0.004ms returns 601024530
+T8A58 019:468.284 JLINK_GetOEMString(...)
+T8A58 019:468.292 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T8A58 019:469.006 - 0.713ms returns 0x00
+T8A58 019:469.022 JLINK_HasError()
+T8A58 019:469.030 JLINK_SetSpeed(5000)
+T8A58 019:469.142 - 0.113ms 
+T8A58 019:469.418 JLINK_HasError()
+T8A58 019:469.428 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T8A58 019:469.462 - 0.033ms returns JLINKARM_RESET_TYPE_NORMAL
+T8A58 019:469.468 JLINK_Reset()
+T8A58 019:469.638   InitTarget() start
+T8A58 019:469.646    J-Link Script File: Executing InitTarget()
+T8A58 019:469.876   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 019:571.970   Error: Failed to initialize DAP.
+T8A58 019:572.044   Can not attach to CPU. Trying connect under reset.
+T8A58 019:623.580   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 019:724.912   Error: Failed to initialize DAP.
+T8A58 019:724.990   Connecting to CPU via connect under reset failed.
+T8A58 019:776.570   InitTarget() end - Took 306ms
+T8A58 019:868.780   InitTarget() start
+T8A58 019:868.820    J-Link Script File: Executing InitTarget()
+T8A58 019:869.172   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 019:970.590   Error: Failed to initialize DAP.
+T8A58 019:970.668   Can not attach to CPU. Trying connect under reset.
+T8A58 020:021.058   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 020:122.686   Error: Failed to initialize DAP.
+T8A58 020:122.762   Connecting to CPU via connect under reset failed.
+T8A58 020:173.696   InitTarget() end - Took 304ms
+T8A58 020:173.770 - 704.298ms 
+T8A58 020:173.912 JLINK_GetId()
+T8A58 020:174.108   InitTarget() start
+T8A58 020:174.142    J-Link Script File: Executing InitTarget()
+T8A58 020:174.444   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 020:275.712   Error: Failed to initialize DAP.
+T8A58 020:275.788   Can not attach to CPU. Trying connect under reset.
+T8A58 020:326.872   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 020:428.794   Error: Failed to initialize DAP.
+T8A58 020:428.820   Connecting to CPU via connect under reset failed.
+T8A58 020:479.356   InitTarget() end - Took 305ms
+T8A58 020:570.808   InitTarget() start
+T8A58 020:570.884    J-Link Script File: Executing InitTarget()
+T8A58 020:571.468   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 020:672.754   Error: Failed to initialize DAP.
+T8A58 020:672.830   Can not attach to CPU. Trying connect under reset.
+T8A58 020:723.268   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 020:825.228   Error: Failed to initialize DAP.
+T8A58 020:825.324   Connecting to CPU via connect under reset failed.
+T8A58 020:877.750   InitTarget() end - Took 306ms
+T8A58 020:877.858 - 703.943ms returns 0x00000000
+T8A58 020:877.930 JLINK_GetId()
+T8A58 020:878.310   InitTarget() start
+T8A58 020:878.390    J-Link Script File: Executing InitTarget()
+T8A58 020:878.962   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 020:981.174   Error: Failed to initialize DAP.
+T8A58 020:981.264   Can not attach to CPU. Trying connect under reset.
+T8A58 021:031.772   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 021:134.016   Error: Failed to initialize DAP.
+T8A58 021:134.108   Connecting to CPU via connect under reset failed.
+T8A58 021:185.298   InitTarget() end - Took 306ms
+T8A58 021:276.836   InitTarget() start
+T8A58 021:276.854    J-Link Script File: Executing InitTarget()
+T8A58 021:277.040   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 021:379.666   Error: Failed to initialize DAP.
+T8A58 021:379.764   Can not attach to CPU. Trying connect under reset.
+T8A58 021:430.766   SWD selected. Executing JTAG -> SWD switching sequence.
+T8A58 021:533.124   Error: Failed to initialize DAP.
+T8A58 021:533.204   Connecting to CPU via connect under reset failed.
+T8A58 021:584.472   InitTarget() end - Took 307ms
+T8A58 021:584.580 - 706.648ms returns 0x00000000
+T8A58 021:596.834 JLINK_GetFirmwareString(...)
+T8A58 021:596.868 - 0.034ms 
+T8A58 024:093.140 JLINK_Close()
+T8A58 024:101.686 - 8.546ms
+T8A58 024:101.704   
+T8A58 024:101.708   Closed
